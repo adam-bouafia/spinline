@@ -1,5 +1,7 @@
 # Spinline
 
+**Read online:** [adam-bouafia.github.io/spinline](https://adam-bouafia.github.io/spinline/)
+
 [![CI](https://github.com/adam-bouafia/spinline/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/adam-bouafia/spinline/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-orange)
 ![Platforms](https://img.shields.io/badge/platforms-iOS%2017%20%7C%20macOS%2014%20%7C%20Linux%20(core)-lightgrey)
